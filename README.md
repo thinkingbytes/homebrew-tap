@@ -2,10 +2,10 @@
 
 Homebrew casks for Thinking Bytes software.
 
-[whisprkeet](https://whisprkeet.com) is being prepared for its first beta release. Once the cask is published, install it with:
+Install the [whisprkeet](https://whisprkeet.com) beta on an Apple silicon Mac running macOS Sonoma or later:
 
 ```sh
 brew install --cask thinkingbytes/tap/whisprkeet-beta
 ```
 
-The cask is not available yet. A signed and notarized release is required before this command will work.
+The beta contains the notarized app build archived on 9 December 2026.
