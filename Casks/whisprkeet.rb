@@ -1,8 +1,8 @@
 cask "whisprkeet" do
-  version "0.1.2-1796948763"
-  sha256 "832a95f3fd30149652c57b51308aebd483c11cda6545e4d7e49b41a4dc64978a"
+  version "0.2.1-1797121229"
+  sha256 "81cf22c3d16f537f76fc27f2b55053d912c753db3a24a6b22d1f746d9fe56493"
 
-  url "https://github.com/thinkingbytes/homebrew-tap/releases/download/v0.1.2-1796948763/WhisprKeet-0.1.2.dmg"
+  url "https://github.com/thinkingbytes/homebrew-tap/releases/download/v0.2.1-1797121229/WhisprKeet-0.2.1.dmg"
   name "whisprkeet"
   desc "Local speech to text for Mac"
   homepage "https://github.com/thinkingbytes"
